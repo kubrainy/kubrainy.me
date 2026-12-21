@@ -1,6 +1,14 @@
 ---
 title: Kübra Çetinkaya
+role: Mobile & Web Developer
 status: Currently building new projects with Flutter and Nuxt
+education:
+  - title: Software Engineering
+    school: Kütahya Dumlupınar University
+    note: B.Sc. · graduated
+  - title: Computer Engineering
+    school: Master's
+    note: Planned
 ---
 
 Hi! I'm **Kübra Çetinkaya**, a software developer with a degree in Software Engineering. My goal is to build accessible, effective applications that make life easier.

@@ -46,7 +46,7 @@ export default defineNuxtConfig({
   fonts: {
     families: [
       { name: 'Inter', weights: [400, 500, 600, 700], subsets: ['latin', 'latin-ext'], global: true },
-      { name: 'DM Serif Display', weights: [400], subsets: ['latin', 'latin-ext'], global: true },
+      { name: 'DM Serif Display', weights: [400], styles: ['normal', 'italic'], subsets: ['latin', 'latin-ext'], global: true },
     ],
   },
   i18n: {

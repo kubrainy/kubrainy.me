@@ -9,7 +9,13 @@ const localized = z.object({
 })
 
 const meSchema = z.object({
+  role: z.string(),
   status: z.string(),
+  education: z.array(z.object({
+    title: z.string(),
+    school: z.string(),
+    note: z.string().optional(),
+  })),
 })
 
 const blogSchema = z.object({

@@ -1,6 +1,14 @@
 ---
 title: Kübra Çetinkaya
+role: Mobile & Web Developer
 status: Şu an Flutter ve Nuxt ile yeni projeler geliştiriyorum
+education:
+  - title: Yazılım Mühendisliği
+    school: Kütahya Dumlupınar Üniversitesi
+    note: Lisans · mezun
+  - title: Bilgisayar Mühendisliği
+    school: Yüksek Lisans
+    note: Planlanıyor
 ---
 
 Merhaba! Ben **Kübra Çetinkaya**, Yazılım Mühendisliği mezunu bir yazılım geliştiriciyim. Amacım; hayatı kolaylaştıran, erişilebilir ve etkili uygulamalar geliştirmek.

@@ -33,6 +33,9 @@ const others = computed(() => (projects.value ?? []).filter(p => !featured.value
             <h1 class="font-display text-4xl text-highlighted">
               {{ me.title }}
             </h1>
+            <p class="mt-1.5 font-display text-xl/snug text-toned italic">
+              {{ me.role }}
+            </p>
             <p class="mt-2 flex items-center gap-2 text-sm text-muted">
               <span class="relative flex size-2">
                 <span class="absolute inline-flex size-full animate-ping rounded-full bg-success/60 motion-reduce:hidden" />
@@ -40,6 +43,23 @@ const others = computed(() => (projects.value ?? []).filter(p => !featured.value
               </span>
               {{ me.status }}
             </p>
+
+            <div v-if="me.education?.length" class="mt-6 flex gap-6">
+              <template v-for="(item, i) in me.education" :key="item.title">
+                <span v-if="i" class="w-px shrink-0 bg-(--ui-border)" />
+                <div class="min-w-0 flex-1">
+                  <p class="font-display text-lg/snug text-highlighted italic">
+                    {{ item.title }}
+                  </p>
+                  <p class="mt-1.5 text-[10.5px]/normal font-medium tracking-[0.14em] text-muted uppercase">
+                    {{ item.school }}
+                  </p>
+                  <p v-if="item.note" class="mt-1.5 text-xs text-dimmed">
+                    {{ item.note }}
+                  </p>
+                </div>
+              </template>
+            </div>
 
             <ContentRenderer :value="me" class="mt-6" />
 
